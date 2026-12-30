@@ -31,8 +31,8 @@ console = Console()
 
 # Project branding / maintainer contact
 # Original source attribution retained: @Jahid_x_Empire [JXE]
-DEVELOPER_NAME = "@AX_SHAWON"
-DEVELOPER_TELEGRAM_URL = "https://t.me/AX_SHAWON"
+DEVELOPER_NAME = "@sami9090x"
+DEVELOPER_TELEGRAM_URL = "https://t.me/sami9090x"
 
 GARENA_ANTIHACK_URL = "https://ff.garena.com/api/antihack/check_banned"
 BAN_CHECK_API_URL = os.getenv("BAN_CHECK_API_URL", "").strip()
@@ -821,7 +821,7 @@ pre{
 
   <div class="ep-row">
     <span>Endpoints: <code>GET /bancheck?uid=UID</code> &nbsp; <code>GET /bancheck?uid=UID&amp;format=text</code></span>
-    <span>Maintained by <a href="https://t.me/AX_SHAWON" target="_blank" rel="noopener">{{ developer }}</a></span>
+    <span>Maintained by <a href="https://t.me/sami9090x" target="_blank" rel="noopener">{{ developer }}</a></span>
   </div>
 </main>
 
